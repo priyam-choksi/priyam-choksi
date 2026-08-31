@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/priyamchoksi"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/choksipriyam"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="https://priyamchoksi.com"><b>priyamchoksi.com</b></a> &nbsp;·&nbsp;
   <a href="mailto:pymchoksi@gmail.com"><b>Email</b></a>
 </p>
