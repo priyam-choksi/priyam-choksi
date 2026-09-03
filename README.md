@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/choksipriyam"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="https://priyamchoksi.com"><b>priyamchoksi.com</b></a> &nbsp;·&nbsp;
-  <a href="mailto:pymchoksi@gmail.com"><b>Email</b></a>
+  <a href="mailto:choksi.pym@gmail.com"><b>Email</b></a>
 </p>
 
 <img src="divider.svg" width="100%" alt="">
@@ -57,7 +57,7 @@ I'm open to Data and AI Engineer roles in healthcare, fintech, or SaaS where I c
 |---|---|---|
 | **Trade Arena** | 11 agents turn market data into trades; 7 LLMs competed on identical data for 383 rounds and Llama-3.3-70B won at **+32.63%**; the Strategy Arena ran 1,800 tournament rounds over a shared $1M pool | [Live](https://tradearena.site) · [Repo](https://github.com/priyam-choksi/matsmatsmats) |
 | **Agentic Customer Triage** | Routes tickets into 27 categories at **91% accuracy** and resolves **74% of 2,000+ monthly tickets** without human escalation; LangGraph travel graph + a 3-agent banking chain | [Repo](https://github.com/priyam-choksi/agentic-customer-triage-system) |
-| **CXR Latent Diffusion** | A **151.8M-parameter** system that generates chest X-rays from radiology text; SSIM 0.82, FID 18.7, beating GAN and VQGAN baselines; first-author publication | [Paper](https://doi.org/10.20944/preprints202506.1783.v1) · [Repo](https://github.com/priyam-choksi/cxr_diffusion) |
+| **CXR Latent Diffusion** | A **151.8M-parameter** system that generates chest X-rays from radiology text; SSIM 0.82, FID 18.7, beating GAN and VQGAN baselines; first-author publication | [Paper](https://doi.org/10.20944/preprints202506.1783.v1) · [Repo](https://github.com/priyam-choksi/cxr-diffusion) |
 | **Multi-omics Pipeline** | The BWH / Harvard genomic pipeline: **48–72h → 15 min** on 5.8TB, and researchers went from 2–3 analyses a week to 10–15 (code confidential per BWH policy) | [Site](https://priyamchoksi.com/#/projects) |
 | **DW & BI Integration** | Four source platforms (SQL Server, MySQL, PostgreSQL, Oracle) into one star-schema warehouse, built in parallel in both Talend and SSIS | [Repo](https://github.com/priyam-choksi/Data-Integration-and-Business-Intelligence) |
 | **Diabetes Prediction Platform** | Logistic regression at **95.97% / 0.9587 ROC-AUC** on 100K records; I compared five algorithms and wrote the tradeoffs up as a paper | [Live](https://diabetes-prediction-and-analytics.streamlit.app/) · [Repo](https://github.com/priyam-choksi/Diabetes-Streamlit-App/) · [Demo](https://youtu.be/gIcCXWj7e-A) |
