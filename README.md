@@ -1,14 +1,3 @@
-<p align="center">
-  <a href="https://priyamchoksi.com"><img src="header.svg" alt="Priyam Choksi, Data Engineer and AI Engineer" width="100%"></a>
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/choksipriyam"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="https://priyamchoksi.com"><b>priyamchoksi.com</b></a> &nbsp;·&nbsp;
-  <a href="mailto:choksi.pym@gmail.com"><b>Email</b></a>
-</p>
-
-<img src="divider.svg" width="100%" alt="">
 
 I'm a data engineer focused on production data platforms and the LLM and agent systems that run on top of them. My work spans healthcare, fintech, and SaaS: rebuilding large-scale pipelines (including taking a 48-hour genomic workload down to 15 minutes), consolidating data from hundreds of institutional sources into a single warehouse, and shipping applied AI like retrieval-augmented question answering and agentic ticket triage in production. I'm also a published medical-AI researcher, with five peer-reviewed papers and an ESC Young Investigator Award.
 
