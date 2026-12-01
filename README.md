@@ -56,9 +56,3 @@ I'm open to Data and AI Engineer roles in healthcare, fintech, or SaaS where I c
 - **ML over plasma metabolomics, 38,628 participants** · *Circulation* (AHA Scientific Sessions), 2025 · [DOI](https://doi.org/10.1161/circ.152.suppl_3.4347325)
 - **Metabolomic signatures predicting MACE in rheumatoid arthritis** · *Annals of the Rheumatic Diseases* (EULAR), 2025 · [DOI](https://doi.org/10.1016/j.ard.2025.06.099)
 - **Text-conditional chest X-ray generation via latent diffusion** · *Preprints*, 2025 · first author · [DOI](https://doi.org/10.20944/preprints202506.1783.v1)
-
-<img src="divider.svg" width="100%" alt="">
-
-<p align="center"><i>"You have power over your mind, not outside events. Realize this, and you will find strength."</i><br><sub>MARCUS AURELIUS · MEDITATIONS</sub></p>
-
-<p align="center"><sub><a href="https://priyamchoksi.com">PRIYAMCHOKSI.COM</a></sub></p>
