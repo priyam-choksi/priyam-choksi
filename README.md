@@ -38,8 +38,6 @@ I'm open to Data and AI Engineer roles in healthcare, fintech, or SaaS where I c
 
 *Statistical Methods:* survival analysis, Cox regression, logistic regression, A/B testing, cohort analysis
 
-<img src="divider.svg" width="100%" alt="">
-
 ## Selected work
 
 | Project | What it is | Links |
